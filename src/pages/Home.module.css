@@ -1,0 +1,18 @@
+.hero{ max-width: 940px; margin: 2.5rem auto 0; padding: 0 1rem 2rem; text-align: center; }
+.art{ margin: 0 auto 1rem; max-width: 520px; }
+.art img{ width:100%; height:auto; display:block; }
+
+.title{
+  font-family: 'Poppins', ui-sans-serif, system-ui;
+  font-size: clamp(1.8rem, 1.2rem + 1.8vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: .2px;
+  color: #2c2a38;
+  margin: .25rem auto .75rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,.18);
+}
+.accent{ color: var(--brand); text-shadow: 0 2px 4px rgba(0,0,0,.18), 0 0 .9px var(--brand); }
+.lead{ color: #6b6a78; font-size: 1.05rem; margin-top: .25rem; }
+.copy{ color: #6b6a78; max-width: 70ch; margin: .25rem auto; }
+.accentStrong{ color: var(--brand); font-weight: 700; }
+.muted{ color: #9a98a8; margin-top: .5rem; }
