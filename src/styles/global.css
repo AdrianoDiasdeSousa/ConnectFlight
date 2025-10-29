@@ -23,3 +23,16 @@ body {
 a {
   color: inherit;
 }
+/* a raiz precisa ter altura total */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+/* app ocupa a tela toda e cria 2 linhas: conteúdo e footer */
+.app {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: 1fr auto; /* 1) main cresce  2) footer fica no fim */
+}

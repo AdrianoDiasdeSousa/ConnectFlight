@@ -1,0 +1,251 @@
+.wrapper {
+  max-width: 980px;
+  margin: 2rem auto 0;
+  padding: 0 1rem 2rem;
+}
+
+.header h1 {
+  font-size: clamp(1.6rem, 1.2rem + 1.2vw, 2.2rem);
+  margin: 0 0 0.25rem;
+  letter-spacing: 0.3px;
+}
+.header p {
+  color: #66647a;
+  margin: 0;
+}
+
+.toolbar {
+  margin: 1rem 0 1.25rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.filters {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.chip {
+  border: 1px solid #e4e3ea;
+  background: #50c377;
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+.chip:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px #0000000f;
+}
+.active {
+  background: color-mix(in srgb, var(--brand) 12%, #5937d4);
+  border-color: color-mix(in srgb, var(--brand) 45%, #3f20ee);
+}
+
+.right {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* busca */
+.search {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #e4e3ea;
+  border-radius: 0.7rem;
+  padding: 0.4rem 0.6rem;
+  background: #fff;
+}
+.search svg {
+  width: 18px;
+  height: 18px;
+  opacity: 0.65;
+}
+.search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  min-width: 200px;
+  font-weight: 600;
+}
+
+/* ordenação */
+.sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #6b6a78;
+  font-weight: 600;
+}
+.sort select {
+  appearance: none;
+  border: 1px solid #e4e3ea;
+  border-radius: 0.7rem;
+  padding: 0.45rem 0.65rem;
+  background: #fff;
+  font-weight: 600;
+}
+
+/* grid/cards — mesmo look da página de ofertas */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+@media (max-width: 980px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  border: 1px solid #ecebf3;
+  border-radius: 1rem;
+  background: #fff;
+  padding: 1rem;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  border-color: color-mix(in srgb, var(--brand) 28%, #ecebf3);
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+.top h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  letter-spacing: 0.2px;
+}
+
+.subtitle {
+  color: #6c6a7a;
+  margin: 0.1rem 0 0.6rem;
+}
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #7a788a;
+  font-weight: 600;
+  margin-bottom: 0.9rem;
+}
+.dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: #cfcddb;
+}
+
+.tag {
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.5rem;
+  text-transform: capitalize;
+  background: #f4f3fb;
+  color: #5b5967;
+  border: 1px solid #ebe9f4;
+  font-weight: 700;
+}
+.nacional {
+  background: #ecfff5;
+  color: #17663a;
+  border-color: #c9f0d9;
+}
+.internacional {
+  background: #f2f8ff;
+  color: #1a4f86;
+  border-color: #d7e7ff;
+}
+
+.actions {
+  display: flex;
+  gap: 0.6rem;
+}
+.cta {
+  background: var(--brand);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.7rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+.cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+  filter: saturate(1.05);
+}
+.ghost {
+  background: transparent;
+  border: 1px solid #e6e5ee;
+  color: #3b384b;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.7rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+.ghost:hover {
+  border-color: color-mix(in srgb, var(--brand) 30%, #e6e5ee);
+}
+/* --- ROTA (linha de → para) --- */
+.route {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #2e2c3a;
+  margin-bottom: 0.25rem;
+}
+
+/* Força a seta a NÃO herdar regras globais de svg */
+.arrow {
+  width: 22px !important;
+  height: 22px !important;
+  flex: 0 0 22px;
+  display: inline-block;
+}
+
+/* Garante traço correto da seta mesmo com resets globais */
+.arrow path {
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  vector-effect: non-scaling-stroke;
+}
+
+.city {
+  letter-spacing: 0.2px;
+}
+
+/* Mantém o “tipo” encostado à direita na mesma linha */
+.tag {
+  margin-left: auto;
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.5rem;
+  text-transform: capitalize;
+  background: #f4f3fb;
+  color: #5b5967;
+  border: 1px solid #ebe9f4;
+  font-weight: 700;
+}
